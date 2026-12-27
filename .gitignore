@@ -1,0 +1,11 @@
+# API keys live only in the local .env
+.env
+.env.*
+
+.venv/
+__pycache__/
+*.pyc
+
+project_colab.zip
+baseline_outputs.zip
+logs/
